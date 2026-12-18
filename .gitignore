@@ -1,0 +1,6 @@
+node_modules/
+logs/
+config.json
+config.local.json
+run_daily.ps1
+_dbg_plan.ps1
